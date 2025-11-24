@@ -1,0 +1,28 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Перебір властивостей об'єкта</title>
+</head>
+<body>
+
+<script>
+"use strict";
+
+document.write("<h3>Перегляд властивостей об’єкта за допомогою цикла FOR...IN</h3>");
+
+let person = {
+    name: "Крістіна",
+    age: 18,
+    city: "Кропивницький",
+    birthday: "01.01.2007" 
+};
+
+for (let key in person) {
+    document.write(key + ": " + person[key] + "<br>");
+}
+
+</script>
+
+</body>
+</html>

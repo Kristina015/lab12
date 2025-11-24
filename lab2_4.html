@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<title>Оператори циклу</title>
+</head>
+<body>
+
+<script>
+"use strict";
+
+document.write("<p><b>Цикл FOR — сума зарплат</b></p>");
+
+let n = parseInt(prompt("Скільки працівників?"));
+let sum = 0;
+let min = Infinity;
+let max = -Infinity;
+
+for (let i = 1; i <= n; i++) {
+	let salary = parseFloat(prompt("Введіть зарплату працівника №" + i + ":"));
+
+	sum += salary;
+
+	if (salary < min) min = salary;
+	if (salary > max) max = salary;
+}
+
+document.write("Загальна сума зарплат: " + sum + "<br>");
+document.write("Мінімальна зарплата: " + min + "<br>");
+document.write("Максимальна зарплата: " + max + "<br>");
+
+document.write("<p><b>Цикл WHILE — підрахунок парних чисел</b></p>");
+
+let limit = parseInt(prompt("Введіть верхню межу (число):"));
+let countEven = 0;
+let i = 1;
+
+while (i <= limit) {
+	if (i % 2 === 0) countEven++;
+	i++;
+}
+
+document.write("Кількість парних чисел від 1 до " + limit + ": " + countEven + "<br>");
+
+document.write("<p><b>Цикл DO WHILE — поки не введено число більше 100</b></p>");
+
+let number;
+
+do {
+	number = parseFloat(prompt("Введіть число (воно має бути > 100):"));
+} while (number <= 100);
+
+document.write("Ви ввели число більше 100: " + number);
+
+</script>
+
+</body>
+</html>

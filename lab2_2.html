@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Порівняння зарплат</title>
+</head>
+<body>
+
+<script>
+"use strict";
+
+document.write("<h2 style='text-align:center'>Порівняння зарплат працівників</h2>");
+
+
+let a = parseFloat(prompt("Введіть зарплату працівника A:"));
+let b = parseFloat(prompt("Введіть зарплату працівника B:"));
+let c = parseFloat(prompt("Введіть зарплату працівника C:"));
+
+document.write("<p>Введені зарплати: A = " + a + ", B = " + b + ", C = " + c + "</p>");
+
+
+if (a > b && a > c) {
+    document.write("<p>Найбільша зарплата у працівника A — " + a + "</p>");
+} 
+else if (b > c) {
+    document.write("<p>Найбільша зарплата у працівника B — " + b + "</p>");
+} 
+else {
+    document.write("<p>Найбільша зарплата у працівника C — " + c + "</p>");
+}
+
+
+let max = a > b ? a : b;
+max = max > c ? max : c;
+
+document.write("<p><b>Найбільша зарплата (через тернарний оператор):</b> " + max + "</p>");
+
+</script>
+
+</body>
+</html>

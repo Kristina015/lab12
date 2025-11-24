@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<title>Знак зодіаку</title>
+</head>
+<body>
+
+<script>
+"use strict";
+
+let input = prompt("Введіть дату народження у форматі ДД.ММ (наприклад 25.08):");
+
+let day = parseInt(input.split(".")[0]);
+let month = parseInt(input.split(".")[1]);
+
+let zodiac = "";
+
+switch (month) {
+	case 1:
+		zodiac = (day < 20) ? "Козеріг" : "Водолій";
+		break;
+	case 2:
+		zodiac = (day < 19) ? "Водолій" : "Риби";
+		break;
+	case 3:
+		zodiac = (day < 21) ? "Риби" : "Овен";
+		break;
+	case 4:
+		zodiac = (day < 20) ? "Овен" : "Телець";
+		break;
+	case 5:
+		zodiac = (day < 21) ? "Телець" : "Близнюки";
+		break;
+	case 6:
+		zodiac = (day < 22) ? "Близнюки" : "Рак";
+		break;
+	case 7:
+		zodiac = (day < 23) ? "Рак" : "Лев";
+		break;
+	case 8:
+		zodiac = (day < 23) ? "Лев" : "Діва";
+		break;
+	case 9:
+		zodiac = (day < 23) ? "Діва" : "Терези";
+		break;
+	case 10:
+		zodiac = (day < 23) ? "Терези" : "Скорпіон";
+		break;
+	case 11:
+		zodiac = (day < 22) ? "Скорпіон" : "Стрілець";
+		break;
+	case 12:
+		zodiac = (day < 22) ? "Стрілець" : "Козеріг";
+		break;
+	default:
+		zodiac = "Дата введена неправильно!";
+}
+
+document.write("<h2>Ваш знак зодіаку: " + zodiac + "</h2>");
+
+</script>
+
+</body>
+</html>

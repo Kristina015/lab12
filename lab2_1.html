@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Використання оператора IF</title>
+</head>
+<body>
+
+<script>
+"use strict";
+
+document.write("<h2 style='text-align:center'>Визначення мови за кодом</h2>");
+
+let lang = prompt("Введіть код мови (ua, en, pl, de):");
+let message = "";
+
+if (lang === "ua") {
+    message = "Українська мова";
+} 
+else if (lang === "en") {
+    message = "Англійська мова";
+} 
+else if (lang === "pl") {
+    message = "Польська мова";
+} 
+else if (lang === "de") {
+    message = "Німецька мова";
+} 
+else {
+    message = "Мову невизначено";
+}
+
+document.write("<p style='font-size:20px; text-align:center'>" + message + "</p>");
+</script>
+
+</body>
+</html>
